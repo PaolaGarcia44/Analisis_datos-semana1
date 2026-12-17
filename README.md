@@ -5,6 +5,8 @@
 
 # Link de google FORM: https://docs.google.com/forms/d/e/1FAIpQLSfXfUtQMtjxK7fh9EOXPZ9b8Div5TJXhrd2aNGU01K8c9LhmQ/viewform?usp=sharing&ouid=104129619405747907300
 
+# Link de DataStudio: https://datastudio.google.com/reporting/fce69a2d-ce7b-4c12-882b-38f95f9bcaf6
+
 # Base de datos: `Riwi_Asistencia_BD_poseidon`
 
 esta base de datos contiene los siguientes datos en las siguientes tablas: 
